@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-rizubao-koufei",
+    "title": "流量卡日租包每天扣1元怎么关：订购查询与取消顺序",
+    "date": "2026-11-29",
+    "tag": "避坑指南",
+    "summary": "流量卡每天被扣1元？先分清一次性日包、日租宝和日租卡，再查账单、已订业务与取消路径，避免反复扣费。",
+    "url": "articles/liuliangka-rizubao-koufei.html"
+  },
+  {
+    "id": "liuliangka-huanji-tingji",
+    "title": "流量卡换新手机后被停机：触发原因与复机顺序",
+    "date": "2026-11-29",
+    "tag": "办卡答疑",
+    "summary": "流量卡换手机后被停机？讲清反诈风控的触发条件、二次实名材料与官方复机顺序，避免反复插拔卡。",
+    "url": "articles/liuliangka-huanji-tingji.html"
+  },
+  {
+    "id": "liuliangka-fuka-tingji",
+    "title": "流量卡主卡停机后副卡还能用吗：关联规则与处理",
+    "date": "2026-11-29",
+    "tag": "用卡技巧",
+    "summary": "流量卡主卡停机，副卡通常会被关联停机。讲清欠费复机、30天销户、转独立套餐与注销的顺序。",
+    "url": "articles/liuliangka-fuka-tingji.html"
+  },
+  {
     "id": "liuliangka-redian-lianbushang",
     "title": "流量卡热点连上却上不了网：频段、连接数与限速排查",
     "date": "2026-11-28",
