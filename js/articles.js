@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-erci-shiming-duanxin",
+    "title": "流量卡二次实名短信链接能点吗：真假核验与官方入口",
+    "date": "2026-11-30",
+    "tag": "避坑指南",
+    "summary": "流量卡收到二次实名短信先别点链接：核对发送号码、业务状态与官方入口，按顺序核验真假并完成本人认证。",
+    "url": "articles/liuliangka-erci-shiming-duanxin.html"
+  },
+  {
+    "id": "liuliangka-sheqi-qianfei",
+    "title": "流量卡不用了直接扔掉会怎样：欠费、实名名额与销户顺序",
+    "date": "2026-11-30",
+    "tag": "办卡答疑",
+    "summary": "流量卡闲置后直接扔掉并不等于销户：欠费可能继续累计、实名名额仍被占用，按查账单、结清、销户、解绑的顺序处理更稳妥。",
+    "url": "articles/liuliangka-sheqi-qianfei.html"
+  },
+  {
+    "id": "liuliangka-diao2g3g",
+    "title": "流量卡突然掉到2G或3G：信号满格却上不了网怎么排查",
+    "date": "2026-11-30",
+    "tag": "用卡技巧",
+    "summary": "流量卡突然只显示2G或3G，先别急着换卡：可能是网络回落、VoLTE、APN或卡槽接触问题，按由软到硬的顺序排查更快。",
+    "url": "articles/liuliangka-diao2g3g.html"
+  },
+  {
     "id": "liuliangka-rizubao-koufei",
     "title": "流量卡日租包每天扣1元怎么关：订购查询与取消顺序",
     "date": "2026-11-29",
