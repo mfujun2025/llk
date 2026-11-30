@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-mingxia-maoming-ka",
+    "title": "名下突然多出一张流量卡：冒名办卡怎么查、怎么销户",
+    "date": "2026-12-01",
+    "tag": "避坑指南",
+    "summary": "名下突然多出一张流量卡别慌。用一证通查核对号码，再向运营商提异议、关停或销户，并处理实名名额与欠费，附官方入口。",
+    "url": "articles/liuliangka-mingxia-maoming-ka.html"
+  },
+  {
+    "id": "liuliangka-xiaoyuan-biye",
+    "title": "毕业离校后校园流量卡还能用吗：改套餐还是销户",
+    "date": "2026-12-01",
+    "tag": "办卡答疑",
+    "summary": "毕业离校后校园流量卡还能用吗？梳理校区流量、合约与优惠期，讲清改套餐、保号、销户顺序，去外地工作前这样处理更稳妥。",
+    "url": "articles/liuliangka-xiaoyuan-biye.html"
+  },
+  {
+    "id": "liuliangka-zengfei-xiaohu",
+    "title": "流量卡赠费没返完就销户：剩余赠费还能退吗",
+    "date": "2026-12-01",
+    "tag": "避坑指南",
+    "summary": "流量卡赠费没返完就销户，剩余赠费多半停发。先分清预存本金与赠送话费，核对合约和违约金，再决定保号、等到期或销户。",
+    "url": "articles/liuliangka-zengfei-xiaohu.html"
+  },
+  {
     "id": "liuliangka-erci-shiming-duanxin",
     "title": "流量卡二次实名短信链接能点吗：真假核验与官方入口",
     "date": "2026-11-30",
