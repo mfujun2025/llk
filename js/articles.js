@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-hanjia-xiaoyuan",
+    "title": "寒假回老家校园流量卡还能用吗：校区流量、合约与临时方案",
+    "date": "2026-12-02",
+    "tag": "办卡答疑",
+    "summary": "寒假回老家，校园流量卡还能用吗？先分清通用、省内、校区和定向流量，再看合约与优惠期，给出短期保号与临时用卡方案。",
+    "url": "articles/liuliangka-hanjia-xiaoyuan.html"
+  },
+  {
+    "id": "liuliangka-yanchanghui-yongse",
+    "title": "演唱会现场流量卡信号满格却发不出消息：拥塞原因与救急办法",
+    "date": "2026-12-02",
+    "tag": "用卡技巧",
+    "summary": "演唱会现场流量卡信号满格却发不出消息，多是基站拥塞而非欠费。讲清原因、现场救急顺序和散场后自查，避免误判换卡。",
+    "url": "articles/liuliangka-yanchanghui-yongse.html"
+  },
+  {
+    "id": "liuliangka-5ga-xianshi",
+    "title": "手机显示5G-A但网速没变快：流量卡要满足哪些条件",
+    "date": "2026-12-02",
+    "tag": "用卡技巧",
+    "summary": "手机显示5G-A但网速没变快，问题可能在覆盖、终端、套餐权益或基站负载。逐项核对流量卡条件，再决定是否办5G-A包。",
+    "url": "articles/liuliangka-5ga-xianshi.html"
+  },
+  {
     "id": "liuliangka-mingxia-maoming-ka",
     "title": "名下突然多出一张流量卡：冒名办卡怎么查、怎么销户",
     "date": "2026-12-01",
