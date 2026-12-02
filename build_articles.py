@@ -4675,22 +4675,59 @@ def news_item_html(a):
     )
 
 
-# 生成 articles.html：全部文章服务端直出进 #newsList（爬虫不执行 JS 也能发现全部文章），
-# 页内 JS 保留作渐进增强（数据一致时重复渲染无副作用，articles.js 手动更新后列表自动同步）
-ARTICLES_PAGE = '''<!DOCTYPE html>
+# 生成 articles.html（第1页）+ articles-2..N.html + tag-xxx*.html 分类聚合页
+# 每页 20 篇，服务端直出；不加载客户端覆盖脚本，避免分页被 JS 冲掉
+PER_PAGE = 20
+TAG_SLUGS = {
+    "套餐推荐": "tuijian", "办卡答疑": "banka", "用卡技巧": "yongka",
+    "避坑指南": "bikeng", "选卡技巧": "xuanka", "套餐评测": "pingce",
+    "代理攻略": "daili",
+}
+
+def _nav_html(current):
+    parts = ['<a href="articles.html"%s>全部</a>' % (' class="on"' if current == "all" else '')]
+    for _tg, _slug in TAG_SLUGS.items():
+        parts.append('<a href="tag-%s.html"%s>%s</a>' %
+                     (_slug, ' class="on"' if current == _tg else '', _tg))
+    return "\n        ".join(parts)
+
+def _pager_html(page, total, url_fn, item_count=None):
+    if total <= 1:
+        return '<nav class="pager"><span class="cur">共 %d 篇</span></nav>' % (item_count if item_count is not None else len(articles_meta))
+    a = ['<nav class="pager">']
+    if page > 1:
+        a.append('<a href="%s">« 首页</a>' % url_fn(1))
+        a.append('<a href="%s">‹ 上一页</a>' % url_fn(page - 1))
+    else:
+        a.append('<span class="dim">« 首页</span>')
+        a.append('<span class="dim">‹ 上一页</span>')
+    a.append('<span class="cur">第 %d / %d 页</span>' % (page, total))
+    if page < total:
+        a.append('<a href="%s">下一页 ›</a>' % url_fn(page + 1))
+        a.append('<a href="%s">末页 »</a>' % url_fn(total))
+    else:
+        a.append('<span class="dim">下一页 ›</span>')
+        a.append('<span class="dim">末页 »</span>')
+    a.append('</nav>')
+    return "\n        ".join(a)
+
+LIST_PAGE = '''<!DOCTYPE html>
 <html lang="zh-CN">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>流量卡资讯｜卡卡速联流量卡 · 每日更新</title>
-  <meta name="description" content="卡卡速联流量卡资讯：流量卡推荐、避坑指南、办卡答疑、用卡技巧、代理攻略，每日更新，帮你选对流量卡、用省每一分钱。">
+  <title>{TITLE}</title>
+  <meta name="description" content="{DESC}">
   <meta name="keywords" content="流量卡资讯,流量卡推荐,流量卡避坑,流量卡怎么选,流量卡知识">
   <link rel="icon" href="images/favicon.png">
-  <link rel="canonical" href="{DOMAIN}/articles.html">
+  <link rel="canonical" href="{DOMAIN}/{CANON}">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/article.css">
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"CollectionPage","name":"流量卡资讯","url":"{DOMAIN}/articles.html"}
+  {"@context":"https://schema.org","@type":"CollectionPage","name":"{NAME}","url":"{DOMAIN}/{CANON}"}
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"首页","item":"{DOMAIN}/"},{"@type":"ListItem","position":2,"name":"流量卡资讯","item":"{DOMAIN}/articles.html"},{"@type":"ListItem","position":3,"name":"{CRUMB}","item":"{DOMAIN}/{CANON}"}]}
   </script>
 <style>
   .news-pin{background:#fff7ec;border:1px solid #ffd9b8;border-left:4px solid #ff6b35;border-radius:10px;padding:1.1em 1.3em;margin-bottom:1.4em;}
@@ -4700,6 +4737,19 @@ ARTICLES_PAGE = '''<!DOCTYPE html>
   .news-pin h2 a:hover{color:#ff6b35;}
   .news-pin .np-sum{margin:0 0 .6em;color:#5a6a85;}
   .news-pin .np-go{color:#ff6b35;font-weight:600;text-decoration:none;}
+  .crumbs{font-size:13px;color:#7a89a0;margin:0 0 14px;}
+  .crumbs a{color:#415475;text-decoration:none;}
+  .crumbs a:hover{color:#ff6b35;}
+  .cat-nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:12px 14px;background:#f7f9fd;border:1px solid #e8edf5;border-radius:10px;}
+  .cat-nav a{font-size:13.5px;color:#415475;text-decoration:none;padding:5px 12px;border-radius:20px;background:#fff;border:1px solid #e2e8f2;}
+  .cat-nav a:hover{color:#ff6b35;border-color:#ff6b35;}
+  .cat-nav a.on{background:#ff6b35;color:#fff;border-color:#ff6b35;}
+  .pager{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap;margin:26px 0 8px;}
+  .pager a,.pager span{font-size:14px;padding:7px 14px;border-radius:8px;border:1px solid #e2e8f2;background:#fff;color:#415475;text-decoration:none;}
+  .pager a:hover{color:#ff6b35;border-color:#ff6b35;}
+  .pager .cur{background:#eef4ff;color:#1c2b4a;font-weight:600;border-color:#d9e4f7;}
+  .pager .dim{color:#aab5c6;background:#fafbfd;}
+  .news-list .tag a{color:inherit;text-decoration:none;}
 </style>
 </head>
 <body>
@@ -4723,20 +4773,18 @@ ARTICLES_PAGE = '''<!DOCTYPE html>
 
   <section class="section" style="padding-bottom:0;">
     <div class="container">
+      <div class="crumbs"><a href="./">首页</a> › <a href="articles.html">流量卡资讯</a> › {CRUMB}</div>
       <div class="news-head">
         <div class="kicker">NEWS · 每日更新</div>
-        <h1>流量卡资讯</h1>
-        <p>套餐评测 · 避坑指南 · 办卡答疑 · 用卡技巧 · 代理攻略，跟着我们每天学一点</p>
+        <h1>{H1}</h1>
+        <p>{HEAD_DESC}</p>
       </div>
-      <div class="news-pin">
-        <div class="np-tag">📌 置顶指南</div>
-        <h2><a href="articles/liuliangka-zhinan.html">流量卡是什么？怎么选不踩坑？2026年流量卡一站式选购指南</a></h2>
-        <p class="np-sum">定义 · 优势 · 适合人群 · 六步选购法 · 避坑清单 · 常见问题FAQ，办卡前看这一篇，不花冤枉钱。</p>
-        <a class="np-go" href="articles/liuliangka-zhinan.html">阅读全文 →</a>
-      </div>
+{PIN}
+      <nav class="cat-nav">{NAV}</nav>
       <div class="news-list" id="newsList">
         {NEWS_ITEMS}
       </div>
+      {PAGER}
     </div>
   </section>
 
@@ -4748,35 +4796,76 @@ ARTICLES_PAGE = '''<!DOCTYPE html>
     <div class="copy">© 2026 卡卡速联流量卡 · 由 GitHub Pages 托管</div>
     </div>
   </footer>
-
-  <script src="js/articles.js"></script>
-  <script>
-    (function () {
-      const list = window.ARTICLES || [];
-      const box = document.getElementById("newsList");
-      if (!box) return;
-      if (!list.length) { box.innerHTML = '<p style="color:#9aa8bd">暂无文章，敬请期待。</p>'; return; }
-      box.innerHTML = list.map(a => `
-        <div class="news-item">
-          <div class="nt"><span class="tag">${a.tag}</span><span class="date">${a.date}</span></div>
-          <h2><a href="${a.url}">${a.title}</a></h2>
-          <p class="sum">${a.summary}</p>
-          <a class="more" href="${a.url}">阅读全文 →</a>
-        </div>`).join("");
-    })();
-  </script>
 </body>
 </html>'''
 
-news_items = "\n        ".join(news_item_html(a) for a in articles_meta)
-articles_page = (ARTICLES_PAGE
-                 .replace("{NEWS_ITEMS}", news_items)
-                 .replace("{STORE}", STORE)
-                 .replace("{AGENT}", AGENT)
-                 .replace("{DOMAIN}", DOMAIN))
-with open(os.path.join(BASE, "articles.html"), "w", encoding="utf-8", newline="\n") as f:
-    f.write(articles_page)
-print("已生成: articles.html（列表页 SSR，%d 篇文章服务端直出）" % len(articles_meta))
+PIN_HTML = '''      <div class="news-pin">
+        <div class="np-tag">📌 置顶指南</div>
+        <h2><a href="articles/liuliangka-zhinan.html">流量卡是什么？怎么选不踩坑？2026年流量卡一站式选购指南</a></h2>
+        <p class="np-sum">定义 · 优势 · 适合人群 · 六步选购法 · 避坑清单 · 常见问题FAQ，办卡前看这一篇，不花冤枉钱。</p>
+        <a class="np-go" href="articles/liuliangka-zhinan.html">阅读全文 →</a>
+      </div>'''
+
+def _item_html(a):
+    h = news_item_html(a)
+    slug = TAG_SLUGS.get(a.get("tag", ""))
+    if slug:
+        h = h.replace('<span class="tag">%s</span>' % a["tag"],
+                      '<span class="tag"><a href="tag-%s.html">%s</a></span>' % (slug, a["tag"]), 1)
+    return h
+
+def _render(items, *, title, desc, canon, crumb, h1, head_desc,
+            nav_current, page, total, url_fn, pin):
+    return (LIST_PAGE
+            .replace("{TITLE}", title).replace("{DESC}", desc)
+            .replace("{DOMAIN}", DOMAIN).replace("{CANON}", canon)
+            .replace("{NAME}", title.split("｜")[0]).replace("{CRUMB}", crumb)
+            .replace("{H1}", h1).replace("{HEAD_DESC}", head_desc)
+            .replace("{NAV}", _nav_html(nav_current))
+            .replace("{NEWS_ITEMS}", "\n        ".join(_item_html(a) for a in items))
+            .replace("{PAGER}", _pager_html(page, total, url_fn, len(items)))
+            .replace("{PIN}", pin)
+            .replace("{STORE}", STORE).replace("{AGENT}", AGENT))
+
+main_pages = max(1, (len(articles_meta) + PER_PAGE - 1) // PER_PAGE)
+for _pg in range(1, main_pages + 1):
+    _chunk = articles_meta[(_pg - 1) * PER_PAGE: _pg * PER_PAGE]
+    _canon = "articles.html" if _pg == 1 else "articles-%d.html" % _pg
+    _urlfn = lambda x: "articles.html" if x == 1 else "articles-%d.html" % x
+    _title = "流量卡资讯｜卡卡速联流量卡 · 每日更新" if _pg == 1 else "流量卡资讯 第%d页｜卡卡速联流量卡" % _pg
+    _desc = ("卡卡速联流量卡资讯：流量卡推荐、避坑指南、办卡答疑、用卡技巧、代理攻略，每日更新，帮你选对流量卡、用省每一分钱。"
+             if _pg == 1 else "卡卡速联流量卡资讯第%d页：套餐评测、避坑指南、办卡答疑、用卡技巧，每日更新。" % _pg)
+    _html = _render(_chunk, title=_title, desc=_desc, canon=_canon,
+                    crumb=("流量卡资讯" if _pg == 1 else "第%d页" % _pg),
+                    h1="流量卡资讯", head_desc="套餐评测 · 避坑指南 · 办卡答疑 · 用卡技巧 · 代理攻略，跟着我们每天学一点",
+                    nav_current="all", page=_pg, total=main_pages, url_fn=_urlfn,
+                    pin=PIN_HTML if _pg == 1 else "")
+    with open(os.path.join(BASE, _canon), "w", encoding="utf-8", newline="\n") as f:
+        f.write(_html)
+
+cat_pages = {}
+for _tg, _slug in TAG_SLUGS.items():
+    _subset = [a for a in articles_meta if a.get("tag") == _tg]
+    if not _subset:
+        continue
+    _n = max(1, (len(_subset) + PER_PAGE - 1) // PER_PAGE)
+    cat_pages[_tg] = _n
+    for _pg in range(1, _n + 1):
+        _chunk = _subset[(_pg - 1) * PER_PAGE: _pg * PER_PAGE]
+        _canon = "tag-%s.html" % _slug if _pg == 1 else "tag-%s-%d.html" % (_slug, _pg)
+        _urlfn = (lambda x, s=_slug: "tag-%s.html" % s if x == 1 else "tag-%s-%d.html" % (s, x))
+        _title = "%s流量卡资讯｜卡卡速联流量卡" % _tg if _pg == 1 else "%s流量卡资讯 第%d页｜卡卡速联流量卡" % (_tg, _pg)
+        _desc = "卡卡速联流量卡%s资讯：精选%s相关文章，每日更新，帮你按主题快速找到用卡攻略与避坑要点。" % (_tg, _tg)
+        _html = _render(_chunk, title=_title, desc=_desc, canon=_canon,
+                        crumb=(_tg if _pg == 1 else "%s 第%d页" % (_tg, _pg)),
+                        h1="%s流量卡资讯" % _tg,
+                        head_desc="共 %d 篇%s文章，按发布时间倒序排列" % (len(_subset), _tg),
+                        nav_current=_tg, page=_pg, total=_n, url_fn=_urlfn, pin="")
+        with open(os.path.join(BASE, _canon), "w", encoding="utf-8", newline="\n") as f:
+            f.write(_html)
+
+print("已生成: articles.html + %d 个分页 + %d 个分类页（%d 篇文章，每页 %d 篇）" %
+      (main_pages - 1, sum(cat_pages.values()), len(articles_meta), PER_PAGE))
 
 # 刷新 index.html 首页「最新资讯」：预渲染最新 6 篇（页面 JS 有 children 守卫，不会重复渲染）
 index_path = os.path.join(BASE, "index.html")
@@ -4807,11 +4896,18 @@ if os.path.exists(index_path):
 else:
     print("跳过: 未找到 index.html")
 
-# 自动生成 sitemap.xml（含首页、资讯列表、全部文章）
+# 自动生成 sitemap.xml（含首页、资讯列表、分页、分类页、全部文章）
 import datetime
 today = datetime.date.today().isoformat()
 sitemap_urls = [("/", "1.0", today), ("/articles.html", "0.9", today),
                ("/articles/liuliangka-zhinan.html", "0.9", today)]
+for _pg in range(2, main_pages + 1):
+    sitemap_urls.append(("/articles-%d.html" % _pg, "0.6", today))
+for _tg, _slug in TAG_SLUGS.items():
+    if cat_pages.get(_tg, 0):
+        sitemap_urls.append(("/tag-%s.html" % _slug, "0.6", today))
+        for _pg in range(2, cat_pages[_tg] + 1):
+            sitemap_urls.append(("/tag-%s-%d.html" % (_slug, _pg), "0.5", today))
 for a in articles_meta:
     sitemap_urls.append(("/" + a["url"], "0.8", a["date"]))
 sm = ['<?xml version="1.0" encoding="UTF-8"?>',
@@ -4826,9 +4922,5 @@ for loc, pri, lastmod in sitemap_urls:
 sm.append("</urlset>")
 with open(os.path.join(BASE, "sitemap.xml"), "w", encoding="utf-8", newline="\n") as f:
     f.write("\n".join(sm) + "\n")
-print("已生成: sitemap.xml  （共 %d 个URL）" % len(sitemap_urls))
-
-# 自动生成 robots.txt
-with open(os.path.join(BASE, "robots.txt"), "w", encoding="utf-8", newline="\n") as f:
-    f.write(f"User-agent: *\nAllow: /\n\nSitemap: {DOMAIN}/sitemap.xml\n")
-print("已生成: robots.txt")
+print("已生成: sitemap.xml  （共 %d 个URL，含 %d 个列表/分类页）" %
+      (len(sitemap_urls), main_pages + sum(cat_pages.values())))
