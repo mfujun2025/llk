@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-wangao-jiangsu",
+    "title": "流量卡晚上8点后网速变慢：忙时拥塞与达量限速怎么分",
+    "date": "2026-12-03",
+    "tag": "用卡技巧",
+    "summary": "晚上8点到10点流量卡网速变慢，多是基站忙时拥塞或套餐达量限速。教你三步区分原因，再用切换网络、错峰和官方提速包处理。",
+    "url": "articles/liuliangka-wangao-jiangsu.html"
+  },
+  {
+    "id": "liuliangka-laorenji-tuiwang",
+    "title": "老人机插流量卡没信号：2G、3G退网前要检查什么",
+    "date": "2026-12-03",
+    "tag": "办卡答疑",
+    "summary": "老人机插流量卡没信号，先看手机是否只支持2G、3G，以及VoLTE和SIM卡是否匹配。给出换机、换卡与保留号码的检查顺序。",
+    "url": "articles/liuliangka-laorenji-tuiwang.html"
+  },
+  {
+    "id": "liuliangka-jiezhuan-koujian",
+    "title": "流量卡结转流量先用哪个月：扣减顺序和失效时间",
+    "date": "2026-12-03",
+    "tag": "套餐评测",
+    "summary": "流量卡结转流量不是永久有效。上月结转流量通常先用，再扣本月套餐流量，次月月底失效；改套餐、整月停机可能不结转。",
+    "url": "articles/liuliangka-jiezhuan-koujian.html"
+  },
+  {
     "id": "liuliangka-yidong-taocan-tuijian",
     "title": "中国移动流量卡套餐推荐：2026年怎么选最划算？六档对比+避坑清单",
     "date": "2026-12-02",
