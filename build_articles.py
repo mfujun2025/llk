@@ -12,6 +12,8 @@ os.makedirs(ART_DIR, exist_ok=True)
 STORE = "https://hk.yunhaoka.cn/#/pages/micro_store/index?agent_id=fdef2c8d91da4c9fb967e505d8255dd7"
 AGENT = "https://hk.yunhaoka.cn/#/pages/public/register?code=7755188"
 DOMAIN = "https://大流量卡.中国"
+# sitemap/robots 显式使用 Punycode，避免中文域名在部分爬虫/工具中解析损耗
+SITEMAP_DOMAIN = "https://xn--hlr37kdxtrp8a.xn--fiqs8s"
 HUB_ID = "liuliangka-zhinan"
 HUB_TITLE = "流量卡是什么？怎么选不踩坑？2026年流量卡一站式选购指南"
 
@@ -4914,7 +4916,7 @@ sm = ['<?xml version="1.0" encoding="UTF-8"?>',
       '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for loc, pri, lastmod in sitemap_urls:
     sm.append("  <url>")
-    sm.append(f"    <loc>{DOMAIN}{loc}</loc>")
+    sm.append(f"    <loc>{SITEMAP_DOMAIN}{loc}</loc>")
     sm.append(f"    <lastmod>{lastmod}</lastmod>")
     sm.append("    <changefreq>weekly</changefreq>")
     sm.append(f"    <priority>{pri}</priority>")
