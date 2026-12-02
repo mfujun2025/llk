@@ -1,6 +1,14 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-yidong-taocan-tuijian",
+    "title": "中国移动流量卡套餐推荐：2026年怎么选最划算？六档对比+避坑清单",
+    "date": "2026-12-02",
+    "tag": "套餐推荐",
+    "summary": "中国移动流量卡套餐推荐怎么选？8元保号到39元百G档六档对比、分省特惠卡门槛、通用与定向流量区别、自查退订和办理渠道一次讲清，按用量对号入座不花冤枉钱。",
+    "url": "articles/liuliangka-yidong-taocan-tuijian.html"
+  },
+  {
     "id": "liuliangka-hanjia-xiaoyuan",
     "title": "寒假回老家校园流量卡还能用吗：校区流量、合约与临时方案",
     "date": "2026-12-02",

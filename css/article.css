@@ -32,6 +32,13 @@
 .a-body h2 { font-size: 19px; font-weight: 800; margin: 30px 0 12px; padding-left: 12px; border-left: 4px solid var(--blue); }
 .a-body p { margin: 0 0 14px; text-align: justify; }
 .a-body b { color: var(--blue); }
+.a-body .lead { font-size: 16.5px; color: #1d2b40; background: #f5f9ff; border-left: 4px solid var(--orange); padding: 15px 18px; border-radius: 0 var(--radius) var(--radius) 0; margin-bottom: 22px; }
+.a-body table { width: 100%; border-collapse: collapse; margin: 18px 0 22px; font-size: 14px; }
+.a-body th, .a-body td { border: 1px solid var(--line); padding: 10px 12px; text-align: left; vertical-align: top; }
+.a-body th { background: #eef4ff; color: var(--blue); font-weight: 700; white-space: nowrap; }
+.a-body tr:nth-child(even) td { background: #fafcff; }
+.a-body .faq-q { font-size: 16px; font-weight: 700; margin: 18px 0 6px; color: var(--ink); }
+@media (max-width: 640px) { .a-body table { font-size: 12.5px; } .a-body th, .a-body td { padding: 7px 8px; } }
 
 .cta-box {
   margin: 34px 0 10px; background: linear-gradient(135deg, #eef4ff, #e9f8fb);
