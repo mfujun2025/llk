@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-shexiangtou-wulianka",
+    "title": "流量卡插摄像头能用吗：物联网卡和手机卡别混用",
+    "date": "2026-12-04",
+    "tag": "避坑指南",
+    "summary": "家用摄像头插流量卡前，先分清物联网卡与手机卡：实名主体、停机风险、流量估算和余量查询都不同，别只看月租便宜。",
+    "url": "articles/liuliangka-shexiangtou-wulianka.html"
+  },
+  {
+    "id": "liuliangka-taocan-jiangdang",
+    "title": "流量卡套餐能降档吗：高月租换低月租的办理顺序",
+    "date": "2026-12-04",
+    "tag": "套餐评测",
+    "summary": "流量卡套餐降档不是改个数字：合约期内可能降不了，提前解约要付违约金。先查合约、优惠期和赠费，再决定降档还是换卡。",
+    "url": "articles/liuliangka-taocan-jiangdang.html"
+  },
+  {
+    "id": "liuliangka-chuzhangri-koufei",
+    "title": "流量卡月租几号扣：出账日、扣费顺序与账单核对",
+    "date": "2026-12-04",
+    "tag": "套餐评测",
+    "summary": "流量卡月租通常在出账日一次性扣取。弄清扣费顺序、余额不足停机与套餐到期续费规则，才能避免突然断网和多花冤枉钱。",
+    "url": "articles/liuliangka-chuzhangri-koufei.html"
+  },
+  {
     "id": "liuliangka-liantong-nage-huansuan",
     "title": "中国联通流量卡哪个划算？2026年三档对照与官方计费规则拆解",
     "date": "2026-12-03",
