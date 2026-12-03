@@ -1,6 +1,14 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-liantong-nage-huansuan",
+    "title": "中国联通流量卡哪个划算？2026年三档对照与官方计费规则拆解",
+    "date": "2026-12-03",
+    "tag": "套餐评测",
+    "summary": "中国联通流量卡哪个划算？本文以联通网上营业厅、广东联通网上营业厅公开资费条款为准，拆开套外5元/GB、40GB封顶、流量结转、首充返还与优惠期变价，附19/29/39元三档横向对照表和6组FAQ。卡名和额度随省份批次变动，具体资费以运营商官方页面为准。",
+    "url": "articles/liuliangka-liantong-nage-huansuan.html"
+  },
+  {
     "id": "liuliangka-wangao-jiangsu",
     "title": "流量卡晚上8点后网速变慢：忙时拥塞与达量限速怎么分",
     "date": "2026-12-03",
