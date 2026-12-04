@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-shangwang-ip-yidi",
+    "title": "流量卡上网IP显示外地：会影响账号、定位和本地服务吗",
+    "date": "2026-12-05",
+    "tag": "办卡答疑",
+    "summary": "流量卡上网IP显示外地，多是运营商出口调度所致，不影响通话和GPS定位，但可能影响本地生活入口与账号验证，处理顺序看这里。",
+    "url": "articles/liuliangka-shangwang-ip-yidi.html"
+  },
+  {
+    "id": "liuliangka-shuju-youman",
+    "title": "流量卡要开数据漫游才能上网吗：开关、扣费与排查顺序",
+    "date": "2026-12-05",
+    "tag": "用卡技巧",
+    "summary": "流量卡在国内上网一般不用开数据漫游，但异地卡、部分虚商卡可能需要。开了会不会多扣费，开完仍上不了网怎么排查，一次说清。",
+    "url": "articles/liuliangka-shuju-youman.html"
+  },
+  {
+    "id": "liuliangka-yuezu-kou-liangci",
+    "title": "流量卡一个月扣两次月租：续费、变更与补扣怎么核对",
+    "date": "2026-12-05",
+    "tag": "套餐评测",
+    "summary": "流量卡一个月被扣两次月租，多半是首月折算、套餐变更或欠费补扣。教你看懂账单项目、时间与金额，确认该退还是该补。",
+    "url": "articles/liuliangka-yuezu-kou-liangci.html"
+  },
+  {
     "id": "liuliangka-dianxin-zifei",
     "title": "中国电信流量卡资费怎么算？2026年官方公示四档对照与套外计费规则拆解",
     "date": "2026-12-04",
