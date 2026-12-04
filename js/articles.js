@@ -1,6 +1,14 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-dianxin-zifei",
+    "title": "中国电信流量卡资费怎么算？2026年官方公示四档对照与套外计费规则拆解",
+    "date": "2026-12-04",
+    "tag": "套餐评测",
+    "summary": "中国电信流量卡资费怎么算？本文以中国电信上海、广东网上营业厅及189.cn资费公示为准，拆开19元、29元、59元与792元年卡四档配置、套外5元/GB阶梯与600元封顶、定向流量不免流清单、首月折算和预存100元条款，附两张对照表和6组FAQ。各省卡名与额度随批次变动，具体资费以运营商官方页面为准。",
+    "url": "articles/liuliangka-dianxin-zifei.html"
+  },
+  {
     "id": "liuliangka-shexiangtou-wulianka",
     "title": "流量卡插摄像头能用吗：物联网卡和手机卡别混用",
     "date": "2026-12-04",
