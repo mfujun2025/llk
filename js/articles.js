@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-xinhao-fangdaqi",
+    "title": "流量卡在家里信号差怎么办：信号放大器能不能装、先找谁",
+    "date": "2026-12-06",
+    "tag": "用卡技巧",
+    "summary": "家里流量卡信号差，先分清是覆盖不足、设备问题还是忙时拥塞。私装信号放大器违法还可能干扰基站，正确做法是报障、留证据、等覆盖优化。",
+    "url": "articles/liuliangka-xinhao-fangdaqi.html"
+  },
+  {
+    "id": "liuliangka-fuka-dan-du-zhuxiao",
+    "title": "流量卡副卡能单独注销吗：名额、共享与合户顺序",
+    "date": "2026-12-06",
+    "tag": "办卡答疑",
+    "summary": "流量卡副卡能不能单独注销，取决于副卡类型和主卡套餐。本文讲清合户副卡、虚拟副号、停机保号的差别，以及注销前的解绑与余额处理。",
+    "url": "articles/liuliangka-fuka-dan-du-zhuxiao.html"
+  },
+  {
+    "id": "liuliangka-iphone-redian-apn",
+    "title": "流量卡换到iPhone后热点打不开：APN、双卡与套餐排查",
+    "date": "2026-12-06",
+    "tag": "用卡技巧",
+    "summary": "流量卡换到iPhone后个人热点灰色或连上没网，多与套餐权限、APN字段和双卡数据卡选择有关。按顺序排查，多数问题不用跑营业厅。",
+    "url": "articles/liuliangka-iphone-redian-apn.html"
+  },
+  {
     "id": "liuliangka-shangwang-ip-yidi",
     "title": "流量卡上网IP显示外地：会影响账号、定位和本地服务吗",
     "date": "2026-12-05",
