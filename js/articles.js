@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-gongsi-piliang-ban",
+    "title": "公司给员工批量办流量卡：实名算谁的、离职怎么回收",
+    "date": "2026-12-07",
+    "tag": "办卡答疑",
+    "summary": "公司批量办流量卡，实名登记、号码归属和离职回收要先写清。讲透单位入网证件、员工个人实名风险与销户顺序，避免欠费和名额纠纷。",
+    "url": "articles/liuliangka-gongsi-piliang-ban.html"
+  },
+  {
+    "id": "liuliangka-baohuxing-guanting",
+    "title": "流量卡被保护性关停怎么办：涉诈核验、申诉与复机顺序",
+    "date": "2026-12-07",
+    "tag": "办卡答疑",
+    "summary": "流量卡突然被停，先分清欠费、保护性关停和涉案关停。按官方短信完成实名核验，准备好材料申诉，别点陌生链接、别找内部解封。",
+    "url": "articles/liuliangka-baohuxing-guanting.html"
+  },
+  {
+    "id": "liuliangka-cheza-wifi-jiluyi",
+    "title": "车载WiFi和行车记录仪插流量卡：能不能用、流量怎么算",
+    "date": "2026-12-07",
+    "tag": "用卡技巧",
+    "summary": "车载WiFi、4G行车记录仪能不能插普通流量卡，取决于卡槽和机卡绑定。算清停车监控流量，再选全国通用套餐，避免买卡用不了。",
+    "url": "articles/liuliangka-cheza-wifi-jiluyi.html"
+  },
+  {
     "id": "liuliangka-xinhao-fangdaqi",
     "title": "流量卡在家里信号差怎么办：信号放大器能不能装、先找谁",
     "date": "2026-12-06",
