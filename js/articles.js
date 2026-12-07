@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-liuliang-gongxiang-zhuanzeng",
+    "title": "流量卡的流量能给家人用吗：副卡、共享与转赠的区别",
+    "date": "2026-12-08",
+    "tag": "用卡技巧",
+    "summary": "流量卡套餐流量大多不能转赠，只能共享。讲清副卡、家庭共享与转赠的区别、收费和失效规则，帮家人用流量不花冤枉钱。",
+    "url": "articles/liuliangka-liuliang-gongxiang-zhuanzeng.html"
+  },
+  {
+    "id": "liuliangka-huantao-shengxiao",
+    "title": "流量卡换套餐什么时候生效：剩余流量、赠费与合约怎么算",
+    "date": "2026-12-08",
+    "tag": "办卡答疑",
+    "summary": "流量卡换套餐多为次月生效，原套餐剩余流量不再结转。拆解生效时点、赠费失效与合约违约金，变更前先算清损失。",
+    "url": "articles/liuliangka-huantao-shengxiao.html"
+  },
+  {
+    "id": "liuliangka-waiguoren-shiming",
+    "title": "外国人和港澳台居民办流量卡：证件、网点与数量上限",
+    "date": "2026-12-08",
+    "tag": "办卡答疑",
+    "summary": "外国人和港澳台居民办流量卡要带护照或通行证到指定营业厅。梳理五类有效证件、本人到场要求与一证五号上限，少跑冤枉路。",
+    "url": "articles/liuliangka-waiguoren-shiming.html"
+  },
+  {
     "id": "liuliangka-guangdian-kaopu-ma",
     "title": "广电流量卡靠谱吗？192号段资质、资费公示与办理避坑一次说清",
     "date": "2026-12-07",
