@@ -1,6 +1,14 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-guangdian-kaopu-ma",
+    "title": "广电流量卡靠谱吗？192号段资质、资费公示与办理避坑一次说清",
+    "date": "2026-12-07",
+    "tag": "避坑指南",
+    "summary": "广电流量卡靠谱吗？广电有5G牌照和192号段，资质层面站得住；真正要核对的是优惠期、首充、通用与定向流量比例、套外资费和信号覆盖。本文用官方资费公示和实测资料逐项拆解。",
+    "url": "articles/liuliangka-guangdian-kaopu-ma.html"
+  },
+  {
     "id": "liuliangka-gongsi-piliang-ban",
     "title": "公司给员工批量办流量卡：实名算谁的、离职怎么回收",
     "date": "2026-12-07",
