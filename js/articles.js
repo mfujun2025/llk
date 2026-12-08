@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-hujiao-zhuanjie",
+    "title": "流量卡当备用卡怎么转接来电：呼叫转移设置、资费与取消",
+    "date": "2026-12-09",
+    "tag": "用卡技巧",
+    "summary": "流量卡设呼叫转移后，来电可转到常用号码，功能免费但转接通话按分钟计费。讲清四种转移类型、拨号指令、0.1 元与 0.6 元资费差别和取消方法。",
+    "url": "articles/liuliangka-hujiao-zhuanjie.html"
+  },
+  {
+    "id": "liuliangka-shiming-gengxin",
+    "title": "流量卡实名信息过期怎么办：换证、改名与补登记",
+    "date": "2026-12-09",
+    "tag": "办卡答疑",
+    "summary": "流量卡实名信息过期，多数情况不马上停机，但补卡、过户会受阻。讲清换证更新、改名补登记与过户的区别，以及线上线下要带的材料和异地办理规则。",
+    "url": "articles/liuliangka-shiming-gengxin.html"
+  },
+  {
+    "id": "liuliangka-fangsao-kaishe",
+    "title": "流量卡防骚扰怎么设置：推销电话、境外来电与验证码",
+    "date": "2026-12-09",
+    "tag": "用卡技巧",
+    "summary": "流量卡老接推销和境外来电，可免费开通运营商防骚扰服务。三家开通指令、可拦截的类别与号段、验证码被误拦后的排查顺序，一次讲清。",
+    "url": "articles/liuliangka-fangsao-kaishe.html"
+  },
+  {
     "id": "liuliangka-xuni-yunyingshang-qubie",
     "title": "虚拟运营商流量卡区别详解：170号段、资费与功能限制一次说清",
     "date": "2026-12-08",
