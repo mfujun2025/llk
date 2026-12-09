@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-chujie-chushou-fengxian",
+    "title": "流量卡借给别人用有什么后果：出租出借与实名责任",
+    "date": "2026-12-10",
+    "tag": "避坑指南",
+    "summary": "流量卡借人、出租或转卖，卡涉案后责任先找实名登记人。讲清三种情形、反诈法与联合惩戒后果，以及不用了该销户还是过户。",
+    "url": "articles/liuliangka-chujie-chushou-fengxian.html"
+  },
+  {
+    "id": "liuliangka-taocan-xiajia",
+    "title": "流量卡套餐下架后还能用吗：停售、续约与换套餐",
+    "date": "2026-12-10",
+    "tag": "套餐评测",
+    "summary": "流量卡套餐停售不等于立刻停用，但下线、变更和续约规则差别很大。讲清停售与下线的区别、换套餐为何不能回退，以及到期前后的核对顺序。",
+    "url": "articles/liuliangka-taocan-xiajia.html"
+  },
+  {
+    "id": "liuliangka-kuaidiyuan-jihuo",
+    "title": "流量卡能让快递员代激活吗：代实名、验货与风险",
+    "date": "2026-12-10",
+    "tag": "办卡答疑",
+    "summary": "流量卡上门激活时，身份证和人脸必须由本人操作。讲清正规激活流程、快递员代刷证件的真实案例，以及收卡验货和名下号码自查方法。",
+    "url": "articles/liuliangka-kuaidiyuan-jihuo.html"
+  },
+  {
     "id": "liuliangka-sanda-yunyingshang-duibi",
     "title": "三大运营商流量卡对比：移动、联通、电信怎么选？资费网速信号一次说清",
     "date": "2026-12-09",
