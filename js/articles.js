@@ -1,6 +1,14 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-xiaoyuanka-banli-tiaojian",
+    "title": "校园流量卡办理条件：年龄、材料、认证流程一次说清，学生办卡前必看",
+    "date": "2026-12-10",
+    "tag": "办卡答疑",
+    "summary": "校园流量卡办理条件有哪些？年满16周岁、本人身份证原件、学生身份证明是三条硬门槛。本文讲清年龄限制、新生老生材料清单、学信网认证渠道、激活时限与合约违约金，办卡前对照这篇不跑空。",
+    "url": "articles/liuliangka-xiaoyuanka-banli-tiaojian.html"
+  },
+  {
     "id": "liuliangka-chujie-chushou-fengxian",
     "title": "流量卡借给别人用有什么后果：出租出借与实名责任",
     "date": "2026-12-10",
