@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-qudao-xinzheng",
+    "title": "第三方渠道停售后流量卡在哪办：官方入口与营业厅差别",
+    "date": "2026-12-12",
+    "tag": "办卡答疑",
+    "summary": "2026年8月起第三方互联网渠道停售号卡，流量卡只能走官方App、官网或营业厅。讲清新政口径、三个办理入口和已购卡的续约风险。",
+    "url": "articles/liuliangka-qudao-xinzheng.html"
+  },
+  {
+    "id": "liuliangka-sushe-xiaoyuanwang",
+    "title": "宿舍校园网够用吗：带宽、终端限制与流量卡搭配",
+    "date": "2026-12-12",
+    "tag": "选卡技巧",
+    "summary": "宿舍校园网带宽低、限制终端数、按学期收费，什么时候该补一张流量卡？讲清校园网三个限制、选卡四点和月租搭配算法。",
+    "url": "articles/liuliangka-sushe-xiaoyuanwang.html"
+  },
+  {
+    "id": "liuliangka-paodan-renqun",
+    "title": "跑单一天两三个G：外卖骑手、网约车司机怎么配流量卡",
+    "date": "2026-12-12",
+    "tag": "选卡技巧",
+    "summary": "外卖骑手和网约车司机一天用掉两三个G，流量花在接单、导航和通话上。讲清用量拆算、省流设置和选卡要点，帮跑单的人配一张合适的流量卡。",
+    "url": "articles/liuliangka-paodan-renqun.html"
+  },
+  {
     "id": "liuliangka-wuxian-liuliang-zhende-ma",
     "title": "大流量卡无限流量是真的吗？达量限速规则与避坑自查一次说清",
     "date": "2026-12-11",
