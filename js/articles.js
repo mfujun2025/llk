@@ -1,6 +1,14 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-rizuanka-jifei",
+    "title": "日租流量卡怎么算费用？按天计费规则与算账方法一次说清",
+    "date": "2026-12-12",
+    "tag": "办卡答疑",
+    "summary": "日租流量卡怎么算费用？核心是按天计费：当天首次上网扣日租费得流量，零点清零不结转，不用不扣费。本文拆解三种日租计费模型、运营商官方规则、用超后怎么算，附算账方法和避坑清单。",
+    "url": "articles/liuliangka-rizuanka-jifei.html"
+  },
+  {
     "id": "liuliangka-qudao-xinzheng",
     "title": "第三方渠道停售后流量卡在哪办：官方入口与营业厅差别",
     "date": "2026-12-12",
