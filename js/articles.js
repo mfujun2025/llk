@@ -1,6 +1,14 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-wuxian-liuliang-zhende-ma",
+    "title": "大流量卡无限流量是真的吗？达量限速规则与避坑自查一次说清",
+    "date": "2026-12-11",
+    "tag": "避坑指南",
+    "summary": "大流量卡无限流量是真的吗？市面上打着无限流量旗号的卡实际都是达量限速：高速流量用完后降到1Mbps甚至128Kbps。本文拆解无限流量卡的真实规则、定向流量虚标套路和办卡前五个自查问题，帮你避开流量虚标陷阱。",
+    "url": "articles/liuliangka-wuxian-liuliang-zhende-ma.html"
+  },
+  {
     "id": "liuliangka-baohao-daka-zuhe",
     "title": "老号码改保号套餐再配流量卡：双卡组合怎么算才不亏",
     "date": "2026-12-11",
