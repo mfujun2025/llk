@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-zhilian-weixing",
+    "title": "流量卡能直连卫星吗：天通卫星、北斗短信与开通条件",
+    "date": "2026-12-13",
+    "tag": "用卡技巧",
+    "summary": "流量卡本身不能直连卫星，要号码开通卫星功能、手机支持天通或北斗短信。讲清开通条件、应急包资费与无信号时的正确顺序。",
+    "url": "articles/liuliangka-zhilian-weixing.html"
+  },
+  {
+    "id": "liuliangka-fuhao-shangwang",
+    "title": "流量卡开副号能上网吗：和多号、沃小号与小号退市",
+    "date": "2026-12-13",
+    "tag": "办卡答疑",
+    "summary": "流量卡开副号只能打电话发短信，不能上网。对比和多号、沃小号的资费与限制，天翼小号已退市，想共享流量还得办副卡。",
+    "url": "articles/liuliangka-fuhao-shangwang.html"
+  },
+  {
+    "id": "liuliangka-5gxiaoxi-shoufei",
+    "title": "流量卡发5G消息怎么收费：0.1元一条、富媒体0.3元与关闭方法",
+    "date": "2026-12-13",
+    "tag": "用卡技巧",
+    "summary": "流量卡发5G消息按条计费：文本0.1元、富媒体0.3元，接收免费。讲清是否占用流量、套餐抵扣规则，以及换手机后收不到怎么排查和关闭。",
+    "url": "articles/liuliangka-5gxiaoxi-shoufei.html"
+  },
+  {
     "id": "liuliangka-baonian-taocan-huansuan",
     "title": "流量卡包年套餐划算吗？年付单价、隐藏成本和算账方法一次说清",
     "date": "2026-12-12",
