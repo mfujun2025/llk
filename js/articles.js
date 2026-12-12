@@ -1,6 +1,14 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-baonian-taocan-huansuan",
+    "title": "流量卡包年套餐划算吗？年付单价、隐藏成本和算账方法一次说清",
+    "date": "2026-12-12",
+    "tag": "套餐评测",
+    "summary": "流量卡包年套餐划算吗？日均流量超3G且确定用满一年，包年单价低两到四成；月用量波动大就别办。包年卡不可退订、不可结转，中途退出要赔违约金，这篇把账一次算清。",
+    "url": "articles/liuliangka-baonian-taocan-huansuan.html"
+  },
+  {
     "id": "liuliangka-rizuanka-jifei",
     "title": "日租流量卡怎么算费用？按天计费规则与算账方法一次说清",
     "date": "2026-12-12",
