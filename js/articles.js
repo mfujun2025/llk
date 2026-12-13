@@ -1,6 +1,14 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-chunliu-ka-yu-shouji-ka-qubie",
+    "title": "纯流量卡和手机卡区别在哪？正规卡与物联卡一次分清，办卡前必看",
+    "date": "2026-12-13",
+    "tag": "避坑指南",
+    "summary": "纯流量卡和手机卡区别在哪？正规纯流量卡本质是手机卡，能打电话收短信；物联卡包装的伪纯流量卡只能上网。本文用对照表讲清功能、资费、号码规则差异，附四步验真法和办卡前必问的五个问题，帮你选对卡不踩坑。",
+    "url": "articles/liuliangka-chunliu-ka-yu-shouji-ka-qubie.html"
+  },
+  {
     "id": "liuliangka-zhilian-weixing",
     "title": "流量卡能直连卫星吗：天通卫星、北斗短信与开通条件",
     "date": "2026-12-13",
