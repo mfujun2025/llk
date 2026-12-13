@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-yufufei-houfufei",
+    "title": "流量卡是预付费还是后付费：欠费停机、信用额度与续费差别",
+    "date": "2026-12-14",
+    "tag": "办卡答疑",
+    "summary": "流量卡分预付费和后付费：前者余额不足即停机，后者在信用额度内可欠费使用。讲清停机时限、复机顺序和续费注意点。",
+    "url": "articles/liuliangka-yufufei-houfufei.html"
+  },
+  {
+    "id": "liuliangka-fengzhi-sulv",
+    "title": "流量卡不限速是真的吗：500Mbps峰值速率与实测差距",
+    "date": "2026-12-14",
+    "tag": "用卡技巧",
+    "summary": "流量卡宣传的500Mbps是峰值速率，不是随时能跑到的速度。拆解三大运营商速率档，并给出手机、覆盖、拥塞、测速四步自查。",
+    "url": "articles/liuliangka-fengzhi-sulv.html"
+  },
+  {
+    "id": "liuliangka-kafei-yunfei",
+    "title": "办流量卡要收卡费和运费吗：官方免费寄卡与补卡工本费",
+    "date": "2026-12-14",
+    "tag": "办卡答疑",
+    "summary": "办流量卡多数官方渠道免卡费免运费，补卡换卡才按公示收工本费，邮寄另计。分清新办与补卡，避开到付和代办收费。",
+    "url": "articles/liuliangka-kafei-yunfei.html"
+  },
+  {
     "id": "liuliangka-chunliu-ka-yu-shouji-ka-qubie",
     "title": "纯流量卡和手机卡区别在哪？正规卡与物联卡一次分清，办卡前必看",
     "date": "2026-12-13",
