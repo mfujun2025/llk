@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-yuejieri-jifei",
+    "title": "流量卡月结日怎么算：动态月结、自然月与改期影响",
+    "date": "2026-12-15",
+    "tag": "办卡答疑",
+    "summary": "流量卡月结日不一定是每月1日，月中激活的卡多按开卡日动态月结。讲清两种计费周期、停机复机与首月折算规则，以及结转和续费怎么核对。",
+    "url": "articles/liuliangka-yuejieri-jifei.html"
+  },
+  {
+    "id": "liuliangka-xinhaolan-tubiao",
+    "title": "流量卡信号栏图标怎么看：5G-A、5G+、HD与E代表什么",
+    "date": "2026-12-15",
+    "tag": "用卡技巧",
+    "summary": "流量卡信号栏出现5G-A、5G+、HD或E，含义各不相同。逐个讲清图标代表什么、满格为何上不了网，并给出按图标顺序排查的四步法。",
+    "url": "articles/liuliangka-xinhaolan-tubiao.html"
+  },
+  {
+    "id": "liuliangka-1gb-nengyong-duojiu",
+    "title": "流量卡1GB流量能用多久：刷视频、导航与热点的实际消耗",
+    "date": "2026-12-15",
+    "tag": "用卡技巧",
+    "summary": "1GB流量能刷多久视频、听几小时歌、导航多少公里？按清晰度和使用场景拆开算，并给出查剩余流量、防超套的三步做法。",
+    "url": "articles/liuliangka-1gb-nengyong-duojiu.html"
+  },
+  {
     "id": "liuliangka-buxiansu-taocan",
     "title": "流量卡不限速套餐有哪些？四类在售产品、限速阈值与避坑核对法一次说清",
     "date": "2026-12-14",
