@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-shipin-tonghua-vonr",
+    "title": "流量卡打视频电话要流量吗：5G新通话VoNR的计费与开通条件",
+    "date": "2026-12-16",
+    "tag": "用卡技巧",
+    "summary": "流量卡打视频电话不扣流量、按语音分钟计费。讲清VoNR开通三条件、套外单价怎么查，以及画面卡顿的四步排查法。",
+    "url": "articles/liuliangka-shipin-tonghua-vonr.html"
+  },
+  {
+    "id": "liuliangka-haoduan-zenmekan",
+    "title": "流量卡号段怎么看：162、165、167与196开头分别是哪家",
+    "date": "2026-12-16",
+    "tag": "选卡技巧",
+    "summary": "162、165、167、196开头的流量卡分别属于哪家？按工信部网号分配表讲清转售号段、携号转网限制与归属地影响。",
+    "url": "articles/liuliangka-haoduan-zenmekan.html"
+  },
+  {
+    "id": "liuliangka-feixing-moshi-xinhao",
+    "title": "流量卡信号不好怎么办：飞行模式15秒、重搜网络与省流量用法",
+    "date": "2026-12-16",
+    "tag": "用卡技巧",
+    "summary": "流量卡没信号别急着重启：飞行模式保持15秒再关闭，能让手机干净重连。讲清原理、正确步骤与省流量省电的真实用法。",
+    "url": "articles/liuliangka-feixing-moshi-xinhao.html"
+  },
+  {
     "id": "liuliangka-di-yuezu-tuijian",
     "title": "低月租流量卡推荐：8元到29元四档怎么选？通用流量占比和恢复价一次说清",
     "date": "2026-12-15",
