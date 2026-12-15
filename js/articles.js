@@ -1,6 +1,14 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-di-yuezu-tuijian",
+    "title": "低月租流量卡推荐：8元到29元四档怎么选？通用流量占比和恢复价一次说清",
+    "date": "2026-12-15",
+    "tag": "套餐推荐",
+    "summary": "低月租流量卡推荐按四档拆解：8元保号、19元主流、29元大流量、包年折算。附各档通用流量占比、优惠期与到期恢复价对照表，首充合约恢复价三大坑与四类人群选法，资费以运营商官方页面为准。",
+    "url": "articles/liuliangka-di-yuezu-tuijian.html"
+  },
+  {
     "id": "liuliangka-yuejieri-jifei",
     "title": "流量卡月结日怎么算：动态月结、自然月与改期影响",
     "date": "2026-12-15",
