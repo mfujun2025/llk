@@ -1,6 +1,14 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-dingxiang-liuliang-fanwei",
+    "title": "定向流量卡适用范围：30G定向到底免哪些APP？四大运营商边界一次说清",
+    "date": "2026-12-16",
+    "tag": "避坑指南",
+    "summary": "定向流量卡适用范围怎么查？四大运营商免流APP名单、不免流的广告弹幕外链热点场景、扣减顺序和官方查询入口一次讲清，办卡前先对名单，少交冤枉钱。",
+    "url": "articles/liuliangka-dingxiang-liuliang-fanwei.html"
+  },
+  {
     "id": "liuliangka-shipin-tonghua-vonr",
     "title": "流量卡打视频电话要流量吗：5G新通话VoNR的计费与开通条件",
     "date": "2026-12-16",
