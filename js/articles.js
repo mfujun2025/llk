@@ -1,6 +1,54 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-qianfei-weiyuejin",
+    "title": "流量卡欠费不交会怎样：每日千分之三违约金、停机60天与号码收回",
+    "date": "2026-12-18",
+    "tag": "避坑指南",
+    "summary": "流量卡欠费不交不是停机就完事：每日千分之三违约金、停满30天暂停、60天终止收回号码。看清本金与违约金两笔账，按补交、复机、申诉顺序处理。",
+    "url": "articles/liuliangka-qianfei-weiyuejin.html"
+  },
+  {
+    "id": "liuliangka-yihaoshuangzhongduan",
+    "title": "流量卡能给手表用吗：一号双终端10元功能费与开通条件",
+    "date": "2026-12-18",
+    "tag": "用卡技巧",
+    "summary": "流量卡插不进手表，能共用号码的是 eSIM 一号双终端：每月10元功能费，副设备共享套餐但不支持短信。实名、VoLTE、蓝牙和地区限制逐条讲清。",
+    "url": "articles/liuliangka-yihaoshuangzhongduan.html"
+  },
+  {
+    "id": "liuliangka-jifen-guize",
+    "title": "流量卡消费有积分吗：一元一分、36个月清零与兑换门槛",
+    "date": "2026-12-18",
+    "tag": "用卡技巧",
+    "summary": "流量卡每月扣的月租能攒积分：移动按账单金额乘星级系数、36个月末清零；电信一元一分乘星级倍数、三年滚动清零。实名、欠费与入网6个月决定能不能兑换。",
+    "url": "articles/liuliangka-jifen-guize.html"
+  },
+  {
+    "id": "liuliangka-baifangdi-jieru",
+    "title": "流量卡在异地用会变慢吗：拜访地接入和归属地接入的区别",
+    "date": "2026-12-17",
+    "tag": "用卡技巧",
+    "summary": "同样是全国流量，流量卡异地用为什么更卡？讲清拜访地接入与归属地接入的差别、多出来的时延从哪来，以及自测IP和选卡的三条建议。",
+    "url": "articles/liuliangka-baifangdi-jieru.html"
+  },
+  {
+    "id": "liuliangka-weichengnian-banli",
+    "title": "未满16岁能办流量卡吗：监护人代办、证件和名额限制",
+    "date": "2026-12-17",
+    "tag": "办卡答疑",
+    "summary": "未满16岁办流量卡要监护人出面：只能到自有营业厅代办，登记双方证件并留存照片，户口簿仅限16岁以下使用，一证五号也要提前算清。",
+    "url": "articles/liuliangka-weichengnian-banli.html"
+  },
+  {
+    "id": "liuliangka-12300-shensu",
+    "title": "流量卡投诉没人管怎么办：12300申诉的条件与时间表",
+    "date": "2026-12-17",
+    "tag": "避坑指南",
+    "summary": "流量卡投诉15天没答复怎么办？按《电信用户申诉处理办法》走书面申诉：四个受理条件、五个月时效、5加2加10加30天的时间表一次讲清。",
+    "url": "articles/liuliangka-12300-shensu.html"
+  },
+  {
     "id": "liuliangka-duoshaoqian-yizhang",
     "title": "流量卡多少钱一张？19元到49元四档价格拆解，附真实资费对照",
     "date": "2026-12-17",
