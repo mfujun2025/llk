@@ -1,6 +1,14 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-duoshaoqian-yizhang",
+    "title": "流量卡多少钱一张？19元到49元四档价格拆解，附真实资费对照",
+    "date": "2026-12-17",
+    "tag": "套餐推荐",
+    "summary": "流量卡多少钱一张，答案不是一个数字，而是按档位分布的：19元档主流卡给到80G到270G通用流量，29元档能拿到200G上下加几百分钟通话，39元以上档位流量更大但多数限归属地。本文拆解四档真实价格、首充与恢复价等隐藏成本，教你算清一张卡的真实月成本。",
+    "url": "articles/liuliangka-duoshaoqian-yizhang.html"
+  },
+  {
     "id": "liuliangka-dingxiang-liuliang-fanwei",
     "title": "定向流量卡适用范围：30G定向到底免哪些APP？四大运营商边界一次说清",
     "date": "2026-12-16",
