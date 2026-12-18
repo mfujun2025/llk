@@ -1,6 +1,14 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-qianyi-pianji",
+    "title": "便宜流量卡陷阱有哪些？2026年办卡避坑指南：八类套路逐一拆解",
+    "date": "2026-12-18",
+    "tag": "避坑指南",
+    "summary": "便宜流量卡陷阱有哪些？流量虚标、达量限速、定向流量凑数、物联卡冒充、短期低价引流、首充返费和隐藏合约是八类高频套路。本文结合真实踩坑案例和识别方法，教你下单前就把坑避开，激活后第一时间核对套餐。",
+    "url": "articles/liuliangka-qianyi-pianji.html"
+  },
+  {
     "id": "liuliangka-qianfei-weiyuejin",
     "title": "流量卡欠费不交会怎样：每日千分之三违约金、停机60天与号码收回",
     "date": "2026-12-18",
