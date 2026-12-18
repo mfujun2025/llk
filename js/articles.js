@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-jizhu-qushi-guohu",
+    "title": "流量卡机主去世了怎么办：过户材料、公证继承与余额处理",
+    "date": "2026-12-19",
+    "tag": "办卡答疑",
+    "summary": "家人去世留下的流量卡怎么处理：号码使用权可依法继承，只带死亡证明却办不了过户。三份材料、解绑清单与余额退还路径一次讲清，资费以运营商官方页面为准。",
+    "url": "articles/liuliangka-jizhu-qushi-guohu.html"
+  },
+  {
+    "id": "liuliangka-chaoji-sim",
+    "title": "流量卡能换超级SIM卡吗：NFC刷公交、门禁与换卡费用",
+    "date": "2026-12-19",
+    "tag": "用卡技巧",
+    "summary": "想用手机刷公交地铁，不必换手机，换一张超级SIM卡就行。它换卡不换号、熄屏无网也能刷，但只认 NFC 安卓机。卡费、营业厅限制与换机迁移一次讲清。",
+    "url": "articles/liuliangka-chaoji-sim.html"
+  },
+  {
+    "id": "liuliangka-liuliang-bugou-yong",
+    "title": "流量卡流量不够用怎么办：日包、七天包与提速包怎么选",
+    "date": "2026-12-19",
+    "tag": "用卡技巧",
+    "summary": "流量卡的流量月中见底，加购前先分清三种包：短期包补量、提速包解限速、长期包补整月。日包档位、有效期、优先级与封顶规则一次讲清，别花冤枉钱。",
+    "url": "articles/liuliangka-liuliang-bugou-yong.html"
+  },
+  {
     "id": "liuliangka-qianyi-pianji",
     "title": "便宜流量卡陷阱有哪些？2026年办卡避坑指南：八类套路逐一拆解",
     "date": "2026-12-18",
