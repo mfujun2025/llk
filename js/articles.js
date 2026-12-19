@@ -1,6 +1,14 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-yuezu-19yuan-kaopu-ma",
+    "title": "流量卡月租19元靠谱吗？2026年19元档套餐真实配置与涨价节点全拆解",
+    "date": "2026-12-19",
+    "tag": "套餐评测",
+    "summary": "流量卡月租19元靠谱吗？卡是真的，19元也是真的，但19元通常只走6到10个月，到期恢复29到39元。本文拆解19元档主流配置、优惠期涨价节点、首充与年龄门槛，教你把两年总成本算清楚再决定办不办。",
+    "url": "articles/liuliangka-yuezu-19yuan-kaopu-ma.html"
+  },
+  {
     "id": "liuliangka-jizhu-qushi-guohu",
     "title": "流量卡机主去世了怎么办：过户材料、公证继承与余额处理",
     "date": "2026-12-19",
