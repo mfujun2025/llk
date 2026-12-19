@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-yucun-song-shouji",
+    "title": "流量卡预存话费送手机还能办吗：0元购机暂停、合约赔付与机卡匹配",
+    "date": "2026-12-20",
+    "tag": "避坑指南",
+    "summary": "办流量卡时被推销0元购机，签的可能是贷款合同。分期购机已暂停新增，机卡匹配、最低消费与解约赔付率怎么算，已办和想办的人分别怎么办，一次讲清。",
+    "url": "articles/liuliangka-yucun-song-shouji.html"
+  },
+  {
+    "id": "liuliangka-jituan-qiye-banli",
+    "title": "流量卡公司统一办和个人办有什么区别：集团V网、批量入网与离职处理",
+    "date": "2026-12-20",
+    "tag": "办卡答疑",
+    "summary": "单位统一办的流量卡资费更低、有短号互打，但号码归属、实名到人和离职处理都和个人卡不同。单位要交哪些材料、员工要配合什么、走人后号码归谁，一次说清。",
+    "url": "articles/liuliangka-jituan-qiye-banli.html"
+  },
+  {
+    "id": "liuliangka-nongcun-shanqu-xinhao",
+    "title": "流量卡在农村、山区、工地没信号怎么办：查覆盖、报障与放大器不能私装",
+    "date": "2026-12-20",
+    "tag": "用卡技巧",
+    "summary": "农村、山区、工地信号只有一两格，别急着买信号放大器，私装属违法还会干扰基站。怎么查覆盖、报障留记录、走正规建站，以及合法替代方案一次讲清。",
+    "url": "articles/liuliangka-nongcun-shanqu-xinhao.html"
+  },
+  {
     "id": "liuliangka-yuezu-19yuan-kaopu-ma",
     "title": "流量卡月租19元靠谱吗？2026年19元档套餐真实配置与涨价节点全拆解",
     "date": "2026-12-19",
