@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-yunyouxi-liuliang",
+    "title": "流量卡玩云游戏够不够：延迟、每小时流量与套餐选择",
+    "date": "2026-12-22",
+    "tag": "套餐评测",
+    "summary": "云游戏一小时能吃掉 9GB，流量卡扛得住吗？按 GY/T 396—2023 算清每小时消耗、100G 能玩多久，再讲卡、设备和场景该怎么配。",
+    "url": "articles/liuliangka-yunyouxi-liuliang.html"
+  },
+  {
+    "id": "liuliangka-xianshang-mianshi-beiyong",
+    "title": "流量卡当线上面试、线上考试的备用网络：热点设置与断网预案",
+    "date": "2026-12-22",
+    "tag": "用卡技巧",
+    "summary": "网断了，面试不能重来。用流量卡开热点做备用线路，一小时视频会议约吃 1GB，稳定比峰值速度更重要。热点怎么设、断网后先做什么，按官方带宽要求排成步骤。",
+    "url": "articles/liuliangka-xianshang-mianshi-beiyong.html"
+  },
+  {
+    "id": "liuliangka-tingdian-zhaitian-yingji",
+    "title": "停电、台风、宽带断了：流量卡当应急网络的准备清单",
+    "date": "2026-12-22",
+    "tag": "用卡技巧",
+    "summary": "停电时宽带和固话一起断，手机流量卡成了唯一出口。提前备好充电宝、把5G切回4G、用短信代替视频，并记住营业厅可以免费充电。一份能照着做的应急准备清单。",
+    "url": "articles/liuliangka-tingdian-zhaitian-yingji.html"
+  },
+  {
     "id": "liuliangka-lajiduanxin-jubao",
     "title": "流量卡收到垃圾短信、推销电话怎么举报：12321 三种入口与处理时限",
     "date": "2026-12-21",
