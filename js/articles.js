@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-shoukuan-duanwang-beiyong",
+    "title": "摆摊、小店收款断网怎么办：流量卡做备用网络的用法",
+    "date": "2026-12-23",
+    "tag": "用卡技巧",
+    "summary": "顾客说付了，收款手机却没响。断网时钱照样能到账，丢的是播报和明细。用流量卡给商户端补一条线路，热点、4G 音箱、双卡怎么配，一个月要多少流量，讲清。",
+    "url": "articles/liuliangka-shoukuan-duanwang-beiyong.html"
+  },
+  {
+    "id": "liuliangka-jujia-bangong-liuliang",
+    "title": "流量卡当居家办公的主网络：一天 8 小时的流量账与上行瓶颈",
+    "date": "2026-12-23",
+    "tag": "套餐评测",
+    "summary": "居家办公一天 3 到 5GB，一个月 70 到 110GB，瓶颈常常不在下行而在上行。按飞书、华为公开带宽算清一天的账，再讲卡、设备和摆放怎么配。",
+    "url": "articles/liuliangka-jujia-bangong-liuliang.html"
+  },
+  {
+    "id": "liuliangka-wangke-redian-liuliang",
+    "title": "孩子上网课用流量卡开热点：一小时多少流量、套餐怎么配",
+    "date": "2026-12-23",
+    "tag": "选卡技巧",
+    "summary": "一节网课从 36MB 到 1.3GB，全看开不开摄像头。按 Zoom 官方带宽算清一小时消耗，再讲孩子这端为什么卡、流量卡套餐配到哪一档。",
+    "url": "articles/liuliangka-wangke-redian-liuliang.html"
+  },
+  {
     "id": "liuliangka-yunyouxi-liuliang",
     "title": "流量卡玩云游戏够不够：延迟、每小时流量与套餐选择",
     "date": "2026-12-22",
