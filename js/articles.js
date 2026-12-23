@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-zhuangxiu-guodu-wangluo",
+    "title": "新房装修没宽带，流量卡怎么顶住工地和临时住处",
+    "date": "2026-12-24",
+    "tag": "用卡技巧",
+    "summary": "宽带报装、施工、上门都有公开时限，装修期往往等不起。用流量卡把工地和临时住处先撑起来，热点、4G 路由、监控回传各要多少流量，一次算清。",
+    "url": "articles/liuliangka-zhuangxiu-guodu-wangluo.html"
+  },
+  {
+    "id": "liuliangka-duanzu-kuandai-tidai",
+    "title": "短租两三个月宽带装不了，流量卡能顶一间屋子的网吗",
+    "date": "2026-12-24",
+    "tag": "选卡技巧",
+    "summary": "短租三个月，宽带常卡在房东、合约和排期三道门槛上。流量卡能不能顶一间屋子的网，关键看设备数、上行和月流量，这里把三条路算清楚。",
+    "url": "articles/liuliangka-duanzu-kuandai-tidai.html"
+  },
+  {
+    "id": "liuliangka-jiankong-mensuo-huichuan",
+    "title": "摄像头和可视门锁要联网，流量卡回传一个月吃多少",
+    "date": "2026-12-24",
+    "tag": "套餐评测",
+    "summary": "摄像头和可视门锁联网，流量差别很大：本地卡录像几乎不耗，连续云上传一天二十多 G。按码率算清一个月用量，再决定流量卡配哪一档。",
+    "url": "articles/liuliangka-jiankong-mensuo-huichuan.html"
+  },
+  {
     "id": "liuliangka-shoukuan-duanwang-beiyong",
     "title": "摆摊、小店收款断网怎么办：流量卡做备用网络的用法",
     "date": "2026-12-23",
