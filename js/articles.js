@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-zhanhui-peixun-xianchang",
+    "title": "展会培训三天，人多网慢的现场流量卡怎么用",
+    "date": "2026-12-25",
+    "tag": "用卡技巧",
+    "summary": "展馆里人多、墙体厚，扫码传图都变慢。带一张流量卡进场，热点怎么分、上传留多少、进场前查哪几件事，三天够用不必慌。",
+    "url": "articles/liuliangka-zhanhui-peixun-xianchang.html"
+  },
+  {
+    "id": "liuliangka-kafeiting-bangong-wangluo",
+    "title": "在咖啡厅办公一整天，门店网络和流量卡怎么配合",
+    "date": "2026-12-25",
+    "tag": "用卡技巧",
+    "summary": "门店网络常卡在登录页、设备数和安全三件事上。哪些操作必须切到流量卡、一天大概用多少流量，这里按小时算给你看。",
+    "url": "articles/liuliangka-kafeiting-bangong-wangluo.html"
+  },
+  {
+    "id": "liuliangka-paishe-sucai-beifen-shangxing",
+    "title": "外出拍摄当天备份，流量卡上行能传多少素材",
+    "date": "2026-12-25",
+    "tag": "套餐评测",
+    "summary": "一张 RAW 二三十兆，拍一天就是几个 G。用流量卡回传素材，瓶颈在上行：按文件大小和上行速率算清时间，再决定传精选还是传全量。",
+    "url": "articles/liuliangka-paishe-sucai-beifen-shangxing.html"
+  },
+  {
     "id": "liuliangka-zhuangxiu-guodu-wangluo",
     "title": "新房装修没宽带，流量卡怎么顶住工地和临时住处",
     "date": "2026-12-24",
