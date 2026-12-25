@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-zhuyuan-peihu-wangluo",
+    "title": "住院陪护一周，病房网络慢，流量卡怎么用才够",
+    "date": "2026-12-26",
+    "tag": "用卡技巧",
+    "summary": "病房WiFi常分内网和外网，外网又慢又限。陪护一周要多少流量、流量卡怎么备怎么用，这里按小时和天数算给你看。",
+    "url": "articles/liuliangka-zhuyuan-peihu-wangluo.html"
+  },
+  {
+    "id": "liuliangka-luying-xinhao-redian",
+    "title": "露营两晚山上没信号，流量卡和热点怎么撑住",
+    "date": "2026-12-26",
+    "tag": "用卡技巧",
+    "summary": "营地常在山体背面、覆盖边缘，信号强弱看基站怎么建。两晚要多少流量、热点怎么摆省电，带一张流量卡上山前先看这篇。",
+    "url": "articles/liuliangka-luying-xinhao-redian.html"
+  },
+  {
+    "id": "liuliangka-minsu-kefang-wifi",
+    "title": "民宿客房WiFi总被吐槽，流量卡怎么当兜底备份",
+    "date": "2026-12-26",
+    "tag": "用卡技巧",
+    "summary": "客房WiFi差评，多半是布点、分散院落和上行三件事没做好。房东能自己改的几处，加一张兜底的流量卡，比升级套餐更能救评价。",
+    "url": "articles/liuliangka-minsu-kefang-wifi.html"
+  },
+  {
     "id": "liuliangka-zhanhui-peixun-xianchang",
     "title": "展会培训三天，人多网慢的现场流量卡怎么用",
     "date": "2026-12-25",
