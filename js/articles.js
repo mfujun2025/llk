@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-huoche-siji-kuasheng",
+    "title": "跨省跑长途，货车司机的流量卡怎么配才不断线",
+    "date": "2026-12-27",
+    "tag": "用卡技巧",
+    "summary": "跨省跑干线，隧道、山区和服务区各有各的坑。主卡通话、副卡上网怎么分工，一个月要吃多少流量，按跑法算给你看。",
+    "url": "articles/liuliangka-huoche-siji-kuasheng.html"
+  },
+  {
+    "id": "liuliangka-hezu-kuandai-fentan",
+    "title": "合租宽带摊钱扯不清，一张流量卡能不能顶",
+    "date": "2026-12-27",
+    "tag": "选卡技巧",
+    "summary": "合租一条宽带，晚上一起用就卡，室友搬走还断网。流量卡单独顶一个月划不划算，账算清再决定，顺便把网费怎么摊写清楚。",
+    "url": "articles/liuliangka-hezu-kuandai-fentan.html"
+  },
+  {
+    "id": "liuliangka-chejian-xinhao-gongren",
+    "title": "车间铁皮挡信号、宿舍晚上卡，倒班工人流量卡怎么用",
+    "date": "2026-12-27",
+    "tag": "用卡技巧",
+    "summary": "车间铁皮墙挡信号，宿舍 WiFi 晚上挤。倒班工人一个班用多少流量、流量卡怎么放怎么用，按工位和班次给具体做法。",
+    "url": "articles/liuliangka-chejian-xinhao-gongren.html"
+  },
+  {
     "id": "liuliangka-zhuyuan-peihu-wangluo",
     "title": "住院陪护一周，病房网络慢，流量卡怎么用才够",
     "date": "2026-12-26",
