@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-gongzufang-gongkuan",
+    "title": "公租房刚搬进去，宽带来不及装，流量卡怎么顶过过渡期",
+    "date": "2026-12-28",
+    "tag": "选卡技巧",
+    "summary": "拿到钥匙宽带还没通，受理排期少则三五天。过渡期该不该办、一个月吃多少流量、卡放哪儿，按实测和用量算清楚再决定。",
+    "url": "articles/liuliangka-gongzufang-gongkuan.html"
+  },
+  {
+    "id": "liuliangka-baoguanhang-houdai",
+    "title": "报关行、货代的流量卡怎么配：人在堆场跑，单证在电脑上",
+    "date": "2026-12-28",
+    "tag": "用卡技巧",
+    "summary": "上午打单、下午进堆场看箱，两种场景网络要求完全不同。流量卡怎么分工、一天吃多少流量、堆场里满格没速度怎么办，逐条说清。",
+    "url": "articles/liuliangka-baoguanhang-houdai.html"
+  },
+  {
+    "id": "liuliangka-dapeng-guoyuan-xinhao",
+    "title": "大棚满格传不出去、田里没信号，果农的流量卡怎么用",
+    "date": "2026-12-28",
+    "tag": "用卡技巧",
+    "summary": "直播间卡住、收款码转圈，果农最怕这两件事。大棚和果园里为什么满格没速度，旺季一天吃多少流量，位置和双卡怎么安排。",
+    "url": "articles/liuliangka-dapeng-guoyuan-xinhao.html"
+  },
+  {
     "id": "liuliangka-huoche-siji-kuasheng",
     "title": "跨省跑长途，货车司机的流量卡怎么配才不断线",
     "date": "2026-12-27",
