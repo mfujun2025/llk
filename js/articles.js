@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-lengku-lenglian",
+    "title": "冷库门口才有信号，冷链仓管的流量卡怎么用",
+    "date": "2026-12-29",
+    "tag": "用卡技巧",
+    "summary": "冷库六面金属夹芯板，库里常常一格信号都没有。流量卡一天吃多少、哪些活最吃网、位置和双卡怎么排，逐条说清。",
+    "url": "articles/liuliangka-lengku-lenglian.html"
+  },
+  {
+    "id": "liuliangka-jiaxiao-jiaolian",
+    "title": "驾校教练的流量卡：候考区抢网、考场别指望热点",
+    "date": "2026-12-29",
+    "tag": "用卡技巧",
+    "summary": "候考区几十号人一起刷、考场里还有信号屏蔽。教练这张流量卡一天吃多少流量、哪些用法有风险、套餐到期怎么续，讲清楚。",
+    "url": "articles/liuliangka-jiaxiao-jiaolian.html"
+  },
+  {
+    "id": "liuliangka-yanglaoyuan-hugong",
+    "title": "养老院护工值班，流量卡和机构WiFi怎么分工",
+    "date": "2026-12-29",
+    "tag": "用卡技巧",
+    "summary": "长走廊、厚墙、探视高峰，机构WiFi总有覆盖不到的角落。护工一张流量卡值班吃多少、老人的视频卡怎么选、余量怎么查，逐条说清。",
+    "url": "articles/liuliangka-yanglaoyuan-hugong.html"
+  },
+  {
     "id": "liuliangka-gongzufang-gongkuan",
     "title": "公租房刚搬进去，宽带来不及装，流量卡怎么顶过过渡期",
     "date": "2026-12-28",
