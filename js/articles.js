@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-qixiu-chejian",
+    "title": "汽修厂的流量卡：钣金车间、地沟和诊断电脑",
+    "date": "2026-12-30",
+    "tag": "避坑指南",
+    "summary": "钣金车间是金属壳，地沟在半地下，举升机旁一堆铁。汽修工的流量卡一天吃多少、哪些活最费、位置和双卡怎么配，逐条说清。",
+    "url": "articles/liuliangka-qixiu-chejian.html"
+  },
+  {
+    "id": "liuliangka-youeryuan-laoshi",
+    "title": "幼儿园老师的流量卡：家长群发视频，WiFi 挤不动",
+    "date": "2026-12-30",
+    "tag": "用卡技巧",
+    "summary": "教室里墙多、几十台设备抢一条宽带，家长群发视频常常传不上去。幼儿园老师的流量卡一天吃多少、怎么省、余量怎么查，逐条说清。",
+    "url": "articles/liuliangka-youeryuan-laoshi.html"
+  },
+  {
+    "id": "liuliangka-kouqiang-zhensuo",
+    "title": "口腔诊所的网总掉，流量卡能兜住多少",
+    "date": "2026-12-30",
+    "tag": "用卡技巧",
+    "summary": "诊室隔墙多、候诊区人多、医保结算走专网。流量卡在口腔诊所里能顶哪些环节、顶不住哪些，备用网怎么配、怎么验，逐条说清。",
+    "url": "articles/liuliangka-kouqiang-zhensuo.html"
+  },
+  {
     "id": "liuliangka-lengku-lenglian",
     "title": "冷库门口才有信号，冷链仓管的流量卡怎么用",
     "date": "2026-12-29",
