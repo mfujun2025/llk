@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-bianlidian",
+    "title": "便利店的流量卡：收银、监控和夜班那八小时",
+    "date": "2026-12-31",
+    "tag": "用卡技巧",
+    "summary": "收银台一排队伍，付款却卡在转圈，这是便利店的日常。一张流量卡能兜住哪些环节、监控该不该走它、位置和账单怎么配，逐条说清。",
+    "url": "articles/liuliangka-bianlidian.html"
+  },
+  {
+    "id": "liuliangka-faxingshi",
+    "title": "发型师的流量卡：一天十几条视频，卡在上传那一分钟",
+    "date": "2026-12-31",
+    "tag": "用卡技巧",
+    "summary": "剪完一个头就要发一条视频，店里的 WiFi 却传不动。发型师一天要传多少、湿区为什么没信号、流量卡怎么分工，逐条说清。",
+    "url": "articles/liuliangka-faxingshi.html"
+  },
+  {
+    "id": "liuliangka-nongjiale",
+    "title": "农家乐的流量卡：山上只剩一格信号，客人还要连 WiFi",
+    "date": "2026-12-31",
+    "tag": "选卡技巧",
+    "summary": "山坳里一格信号，客人一进门就问 WiFi，自己还想开直播卖山货。农家乐的流量卡怎么选、怎么放、怎么算量，逐条说清。",
+    "url": "articles/liuliangka-nongjiale.html"
+  },
+  {
     "id": "liuliangka-qixiu-chejian",
     "title": "汽修厂的流量卡：钣金车间、地沟和诊断电脑",
     "date": "2026-12-30",
