@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-kuaiyindian",
+    "title": "快印店的流量卡：客户传上来一个 300M 的标书",
+    "date": "2027-01-01",
+    "tag": "用卡技巧",
+    "summary": "客户扫个码把三百兆的标书传进店里，队伍全卡在上传进度条上。快印店的流量卡怎么分工、位置怎么放、量怎么算，逐条说清。",
+    "url": "articles/liuliangka-kuaiyindian.html"
+  },
+  {
+    "id": "liuliangka-chongwudian",
+    "title": "宠物店的流量卡：寄养七天，主人天天要看直播",
+    "date": "2027-01-01",
+    "tag": "用卡技巧",
+    "summary": "寄养七天，主人天天刷直播，画面一转圈前台就来电话。宠物店的流量卡要顶多少路上行、镜头怎么收、流量怎么盯，逐条说清。",
+    "url": "articles/liuliangka-chongwudian.html"
+  },
+  {
+    "id": "liuliangka-yaodian",
+    "title": "药店的流量卡：医保那条线，不能拿它去顶",
+    "date": "2027-01-01",
+    "tag": "避坑指南",
+    "summary": "药店有两张网：医保专线和互联网。流量卡能顶进销存和收款，顶不了医保结算。怎么分、怎么核、断网怎么办，逐条说清。",
+    "url": "articles/liuliangka-yaodian.html"
+  },
+  {
     "id": "liuliangka-bianlidian",
     "title": "便利店的流量卡：收银、监控和夜班那八小时",
     "date": "2026-12-31",
