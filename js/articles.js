@@ -1,6 +1,30 @@
 // 流量卡资讯列表数据（按日期倒序）。每日更新：把新文章 {id,title,date,tag,summary,url} 追加到数组头部即可。
 window.ARTICLES = [
   {
+    "id": "liuliangka-xiyidian",
+    "title": "洗衣店的流量卡：柜子装进小区，衣服得自己找回来",
+    "date": "2027-01-02",
+    "tag": "用卡技巧",
+    "summary": "衣服放进小区门口的柜子，洗好扫码取走，链条上每一步都要联网。洗衣店的流量卡怎么摆、掉线会出什么事、几条线怎么分，逐条说清。",
+    "url": "articles/liuliangka-xiyidian.html"
+  },
+  {
+    "id": "liuliangka-taiqiuting",
+    "title": "台球厅的流量卡：半夜没人看店，账得自己算对",
+    "date": "2027-01-02",
+    "tag": "用卡技巧",
+    "summary": "扫码开台、到点提醒、超时断电，前台可以没人，但设备得一直在线。台球厅的流量卡怎么摆、断网会乱哪几笔账、量怎么估，逐条说清。",
+    "url": "articles/liuliangka-taiqiuting.html"
+  },
+  {
+    "id": "liuliangka-zhaoxiangguan",
+    "title": "照相馆的流量卡：一张回执，卡在上传那一步",
+    "date": "2027-01-02",
+    "tag": "用卡技巧",
+    "summary": "证件照拍好只是第一步，按规格上传检测平台、付费、拿回执才算办完。照相馆的流量卡怎么分工、量怎么算、旺季前该做什么，逐条说清。",
+    "url": "articles/liuliangka-zhaoxiangguan.html"
+  },
+  {
     "id": "liuliangka-kuaiyindian",
     "title": "快印店的流量卡：客户传上来一个 300M 的标书",
     "date": "2027-01-01",
